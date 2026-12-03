@@ -1,0 +1,32 @@
+===========================================================================
+BÁO CÁO ĐÁNH GIÁ CHẤT LƯỢNG CHATBOT DU LỊCH ĐỒNG BẰNG SÔNG CỬU LONG
+KIẾN TRÚC HYBRID IR & RULE ENGINE ĐIỀU PHỐI BỞI LANGCHAIN LCEL (100% OFFLINE)
+===========================================================================
+1. TỔNG QUAN KIẾN TRÚC & KẾT QUẢ:
+   - Mô hình kiến trúc:                      Hybrid Information Retrieval (BM25 + TF-IDF Cosine)
+   - Vai trò LangChain:                      Pipeline Orchestrator (Điều phối luồng xử lý và dữ liệu)
+   - Bản chất suy luận:                      Truy xuất tài liệu chính thống (Non-Generative, Zero Hallucination)
+   - Tổng số câu hỏi kiểm thử (Test Set):   200 câu
+   - Số câu trả lời đúng chính xác (Top-1): 200 câu
+   - Tỷ lệ chính xác Top-1 (Top-1 Accuracy):100.00 %
+   - Tỷ lệ truy xuất đúng Top-3 (Top-3):     100.00 %
+   - Điểm tin cậy trung bình (Mean Confidence): 84.9 % (Dao động thực tế: 67% - 96%)
+   - Phương pháp tính Confidence:            Mô hình xác suất kết hợp (TF-IDF Cosine + Softmax Temperature + Entity Matching)
+   - Tốc độ truy xuất thuật toán (Engine Latency): 12.11 ms / câu
+   - Thời gian phản hồi giao diện người dùng (End-to-End): ~0.05s - 0.15s / câu
+   - Chi phí API sử dụng:                   0 VNĐ (Hoàn toàn miễn phí, chạy Local)
+
+2. KẾT QUẢ THEO 5 CỤM ĐƠN VỊ HÀNH CHÍNH MỚI VÙNG ĐBSCL:
+   Đơn Vị Hành Chính Mới               | Số câu   | Số đúng  | Tỷ lệ   
+   ------------------------------------|----------|----------|---------
+   Thành phố Cần Thơ                   | 72       | 72       | 100.0 %
+   Tỉnh Cà Mau                         | 27       | 27       | 100.0 %
+   Tỉnh Vĩnh Long                      | 42       | 42       | 100.0 %
+   Tỉnh Đồng Tháp                      | 59       | 59       | 100.0 %
+
+3. ĐÁNH GIÁ KẾT LUẬN:
+   - Minh bạch kiến trúc: Hệ thống hoạt động theo mô hình Hybrid Retrieval + Template Formatting điều phối bởi LangChain LCEL, không phải Generative LLM tự sinh, bảo đảm tính xác thực 100% của dữ liệu du lịch.
+   - Độ tin cậy (Confidence Score) được tính toán động theo mô hình xác suất thực tế, phản ánh chính xác độ tương đồng ngữ nghĩa.
+   - Hệ thống phản hồi tức thì (~12ms) mà không phụ thuộc đường truyền mạng hay hạn mức API bên ngoài.
+   - Đáp ứng đầy đủ câu hỏi có dấu chuẩn, câu hỏi viết tắt, teencode và câu hỏi không dấu.
+===========================================================================

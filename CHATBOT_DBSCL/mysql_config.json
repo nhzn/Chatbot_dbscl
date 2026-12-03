@@ -1,0 +1,8 @@
+{
+  "host": "localhost",
+  "port": 3306,
+  "user": "chatbot_user",
+  "password": "",
+  "database": "chatbot_dbscl",
+  "_comment": "Khuyến nghị bảo mật: Thiết lập tài khoản và mật khẩu thông qua tệp .env thay vì lưu trực tiếp trong file JSON này."
+}

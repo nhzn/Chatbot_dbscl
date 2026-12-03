@@ -1,0 +1,725 @@
+[
+  {
+    "id": "conv_1796053621860",
+    "title": "Khu du lịch Mũi Cà Mau",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Khu du lịch Mũi Cà Mau",
+        "meta": null
+      },
+      {
+        "role": "assistant",
+        "content": "Tour cano cao tốc xuyên rừng đước Mũi Cà Mau (tuyến Vườn Quốc gia ngập mặn Mũi Cà Mau ra bãi bồi) có giá thuê trọn gói: Tuyến ngắn (khoảng 20km) giá từ 800.000đ - 1.000.000đ/cano (chở 6 - 8 khách); Tuyến dài ra tận Bãi bồi Mũi Cà Mau ngắm đất nở ra rừng (khoảng 35km) giá từ 1.200.000đ - 1.600.000đ/cano. Nếu ghép đoàn lẻ chỉ khoảng 150.000đ - 200.000đ/người.",
+        "meta": {
+          "answer": "Dạ, về câu hỏi của bạn tại **Khu du lịch Quốc gia Mũi Cà Mau & Cột mốc Tọa độ GPS 0001** (Tỉnh Cà Mau):\n\nTour cano cao tốc xuyên rừng đước Mũi Cà Mau (tuyến Vườn Quốc gia ngập mặn Mũi Cà Mau ra bãi bồi) có giá thuê trọn gói: Tuyến ngắn (khoảng 20km) giá từ 800.000đ - 1.000.000đ/cano (chở 6 - 8 khách); Tuyến dài ra tận Bãi bồi Mũi Cà Mau ngắm đất nở ra rừng (khoảng 35km) giá từ 1.200.000đ - 1.600.000đ/cano. Nếu ghép đoàn lẻ chỉ khoảng 150.000đ - 200.000đ/người.\n\n🔗 **Cổng du lịch chính thức:** [https://dulichcamau.info/](https://dulichcamau.info/)\n\nNếu bạn cần mình mách thêm chỗ ăn ngon, khách sạn hoặc cách di chuyển đến đây thì cứ nhắn nhé!",
+          "destination": "Khu du lịch Quốc gia Mũi Cà Mau & Cột mốc Tọa độ GPS 0001",
+          "province": "Tỉnh Cà Mau",
+          "source": "https://dulichcamau.info/",
+          "confidence": 0.87,
+          "related_questions": [
+            "Giá vé tham quan Khu du lịch Quốc gia Mũi Cà Mau & Cột mốc Tọa độ GPS 0001",
+            "Khung giờ đẹp nhất tại Khu du lịch Quốc gia Mũi Cà Mau & Cột mốc Tọa độ GPS 0001",
+            "Ẩm thực đặc sản gần Khu du lịch Quốc gia Mũi Cà Mau & Cột mốc Tọa độ GPS 0001"
+          ],
+          "raw_answer": "Tour cano cao tốc xuyên rừng đước Mũi Cà Mau (tuyến Vườn Quốc gia ngập mặn Mũi Cà Mau ra bãi bồi) có giá thuê trọn gói: Tuyến ngắn (khoảng 20km) giá từ 800.000đ - 1.000.000đ/cano (chở 6 - 8 khách); Tuyến dài ra tận Bãi bồi Mũi Cà Mau ngắm đất nở ra rừng (khoảng 35km) giá từ 1.200.000đ - 1.600.000đ/cano. Nếu ghép đoàn lẻ chỉ khoảng 150.000đ - 200.000đ/người.",
+          "matched_question": "Khu du lịch quốc gia mũi cà mau & cột mốc tọa độ gps 0001 di cano xuyen rung duoc mui ca mau gia bao nhieu tien?",
+          "status": "success",
+          "context_used": false,
+          "retrieval_mode": "Hybrid (BM25 + FAISS Vector + TF-IDF)",
+          "llm_mode": "Grounded Template (Zero-Hallucination)",
+          "tokens": 140,
+          "input_tokens": 7,
+          "output_tokens": 133,
+          "time_taken": 0.0997772216796875,
+          "engine_time_ms": 49.16,
+          "pii_masked": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv_1796059004227",
+    "title": "Chợ nổi Cái Răng có gì đặc biệt?",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Chợ nổi Cái Răng có gì đặc biệt?",
+        "meta": null
+      },
+      {
+        "role": "assistant",
+        "content": "Ẩm thực ăn sáng bồng bềnh trên Chợ nổi Cái Răng là nét văn hóa đặc sắc không thể bỏ lỡ, gồm các món: Bún riêu cua đồng tóp mỡ thơm lừng, hủ tiếu thịt bằm nấu nước dừa ngọt thanh, bún thịt nướng, bánh mì xíu mại, uống cùng ly cà phê phin sữa đá hoặc ly 'cà phê kho' đậm đà truyền thống của bà con thương hồ miền Tây.",
+        "meta": {
+          "answer": "Dạ, về câu hỏi của bạn tại **Chợ nổi Cái Răng** (Thành phố Cần Thơ):\n\nẨm thực ăn sáng bồng bềnh trên Chợ nổi Cái Răng là nét văn hóa đặc sắc không thể bỏ lỡ, gồm các món: Bún riêu cua đồng tóp mỡ thơm lừng, hủ tiếu thịt bằm nấu nước dừa ngọt thanh, bún thịt nướng, bánh mì xíu mại, uống cùng ly cà phê phin sữa đá hoặc ly 'cà phê kho' đậm đà truyền thống của bà con thương hồ miền Tây.\n\n🔗 **Cổng du lịch chính thức:** [https://canthotourism.vn/](https://canthotourism.vn/)\n\nNếu bạn cần mình mách thêm chỗ ăn ngon, khách sạn hoặc cách di chuyển đến đây thì cứ nhắn nhé!",
+          "destination": "Chợ nổi Cái Răng",
+          "province": "Thành phố Cần Thơ",
+          "source": "https://canthotourism.vn/",
+          "confidence": 0.87,
+          "related_questions": [
+            "Giá vé tham quan Chợ nổi Cái Răng",
+            "Khung giờ đẹp nhất tại Chợ nổi Cái Răng",
+            "Ẩm thực đặc sản gần Chợ nổi Cái Răng"
+          ],
+          "raw_answer": "Ẩm thực ăn sáng bồng bềnh trên Chợ nổi Cái Răng là nét văn hóa đặc sắc không thể bỏ lỡ, gồm các món: Bún riêu cua đồng tóp mỡ thơm lừng, hủ tiếu thịt bằm nấu nước dừa ngọt thanh, bún thịt nướng, bánh mì xíu mại, uống cùng ly cà phê phin sữa đá hoặc ly 'cà phê kho' đậm đà truyền thống của bà con thương hồ miền Tây.",
+          "matched_question": "Ad oi trên chợ nổi cái răng có những món ăn sáng đặc sản nào nên thử?",
+          "status": "success",
+          "context_used": false,
+          "retrieval_mode": "Hybrid (BM25 + FAISS Vector + TF-IDF)",
+          "llm_mode": "Grounded Template (Zero-Hallucination)",
+          "tokens": 112,
+          "input_tokens": 11,
+          "output_tokens": 101,
+          "time_taken": 0.3866465091705322,
+          "engine_time_ms": 326.03,
+          "pii_masked": false
+        }
+      },
+      {
+        "role": "user",
+        "content": "Tây Ninh có địa điểm du lịch nào thuộc ĐBSCL?",
+        "meta": null
+      },
+      {
+        "role": "assistant",
+        "content": "Dạ chào bạn nhen! Tỉnh **Tây Ninh (mới)** (hợp nhất từ Tây Ninh và Long An theo Nghị quyết 202/2025/QH15) thuộc vùng **Đông Nam Bộ** (miền Đông), không thuộc phạm vi vùng Đồng bằng sông Cửu Long (ĐBSCL).\n\nVùng ĐBSCL sau khi sắp xếp địa giới hành chính hiện nay gồm **5 đơn vị hành chính cấp tỉnh/thành phố**:\n1. **Thành phố Cần Thơ** (gồm Cần Thơ, Hậu Giang, Sóc Trăng)\n2. **Tỉnh An Giang** (gồm An Giang & Kiên Giang)\n3. **Tỉnh Cà Mau** (gồm Cà Mau & Bạc Liêu)\n4. **Tỉnh Đồng Tháp** (gồm Đồng Tháp & Tiền Giang)\n5. **Tỉnh Vĩnh Long** (gồm Vĩnh Long, Bến Tre, Trà Vinh)\n\nNếu bạn quan tâm đến du lịch miền Tây sông nước ĐBSCL, bạn hãy chọn một trong 5 tỉnh/thành trên để mình tư vấn chi tiết nhen!",
+        "meta": {
+          "answer": "Dạ chào bạn nhen! Tỉnh **Tây Ninh (mới)** (hợp nhất từ Tây Ninh và Long An theo Nghị quyết 202/2025/QH15) thuộc vùng **Đông Nam Bộ** (miền Đông), không thuộc phạm vi vùng Đồng bằng sông Cửu Long (ĐBSCL).\n\nVùng ĐBSCL sau khi sắp xếp địa giới hành chính hiện nay gồm **5 đơn vị hành chính cấp tỉnh/thành phố**:\n1. **Thành phố Cần Thơ** (gồm Cần Thơ, Hậu Giang, Sóc Trăng)\n2. **Tỉnh An Giang** (gồm An Giang & Kiên Giang)\n3. **Tỉnh Cà Mau** (gồm Cà Mau & Bạc Liêu)\n4. **Tỉnh Đồng Tháp** (gồm Đồng Tháp & Tiền Giang)\n5. **Tỉnh Vĩnh Long** (gồm Vĩnh Long, Bến Tre, Trà Vinh)\n\nNếu bạn quan tâm đến du lịch miền Tây sông nước ĐBSCL, bạn hãy chọn một trong 5 tỉnh/thành trên để mình tư vấn chi tiết nhen!",
+          "destination": "Chỉ dẫn địa lý: Tây Ninh thuộc Đông Nam Bộ",
+          "province": "Đông Nam Bộ (Ngoài phạm vi ĐBSCL)",
+          "source": "https://canthotourism.vn/",
+          "confidence": 1.0,
+          "related_questions": [
+            "Tổng quan du lịch ĐBSCL",
+            "Cần Thơ",
+            "An Giang",
+            "Đồng Tháp",
+            "Cà Mau",
+            "Vĩnh Long"
+          ],
+          "status": "success",
+          "raw_answer": "Dạ chào bạn nhen! Tỉnh **Tây Ninh (mới)** (hợp nhất từ Tây Ninh và Long An theo Nghị quyết 202/2025/QH15) thuộc vùng **Đông Nam Bộ** (miền Đông), không thuộc phạm vi vùng Đồng bằng sông Cửu Long (ĐBSCL).\n\nVùng ĐBSCL sau khi sắp xếp địa giới hành chính hiện nay gồm **5 đơn vị hành chính cấp tỉnh/thành phố**:\n1. **Thành phố Cần Thơ** (gồm Cần Thơ, Hậu Giang, Sóc Trăng)\n2. **Tỉnh An Giang** (gồm An Giang & Kiên Giang)\n3. **Tỉnh Cà Mau** (gồm Cà Mau & Bạc Liêu)\n4. **Tỉnh Đồng Tháp** (gồm Đồng Tháp & Tiền Giang)\n5. **Tỉnh Vĩnh Long** (gồm Vĩnh Long, Bến Tre, Trà Vinh)\n\nNếu bạn quan tâm đến du lịch miền Tây sông nước ĐBSCL, bạn hãy chọn một trong 5 tỉnh/thành trên để mình tư vấn chi tiết nhen!",
+          "retrieval_mode": "Hybrid (BM25 + FAISS Vector + TF-IDF)",
+          "llm_mode": "Grounded Template (Zero-Hallucination)",
+          "tokens": 278,
+          "input_tokens": 13,
+          "output_tokens": 265,
+          "time_taken": 0.528742790222168,
+          "engine_time_ms": 345.76,
+          "pii_masked": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv_1796121881910",
+    "title": "Chợ nổi Cái Răng mấy giờ mở cửa?",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Chợ nổi Cái Răng mấy giờ mở cửa?",
+        "meta": null
+      },
+      {
+        "role": "assistant",
+        "content": "Chợ nổi Cái Răng tọa lạc trên sông Cần Thơ (quận Cái Răng, TP Cần Thơ), cách Bến Ninh Kiều khoảng 6km. Chợ họp từ 05:00 sáng và nhộn nhịp nhất từ 05:30 đến 07:00 sáng. Du khách nên xuất phát từ bến tàu lúc 05:00 - 05:30 sáng để đón bình minh rực rỡ và ngắm trọn vẹn cảnh hàng trăm ghe thuyền treo cây bẹo chào bán trái cây sông nước miền Tây.",
+        "meta": {
+          "answer": "Dạ, về câu hỏi của bạn tại **Chợ nổi Cái Răng** (Thành phố Cần Thơ):\n\nChợ nổi Cái Răng tọa lạc trên sông Cần Thơ (quận Cái Răng, TP Cần Thơ), cách Bến Ninh Kiều khoảng 6km. Chợ họp từ 05:00 sáng và nhộn nhịp nhất từ 05:30 đến 07:00 sáng. Du khách nên xuất phát từ bến tàu lúc 05:00 - 05:30 sáng để đón bình minh rực rỡ và ngắm trọn vẹn cảnh hàng trăm ghe thuyền treo cây bẹo chào bán trái cây sông nước miền Tây.\n\n🔗 **Cổng du lịch chính thức:** [https://canthotourism.vn/](https://canthotourism.vn/)\n\nNếu bạn cần mình mách thêm chỗ ăn ngon, khách sạn hoặc cách di chuyển đến đây thì cứ nhắn nhé!",
+          "destination": "Chợ nổi Cái Răng",
+          "province": "Thành phố Cần Thơ",
+          "source": "https://canthotourism.vn/",
+          "confidence": 0.88,
+          "related_questions": [
+            "Giá vé tham quan Chợ nổi Cái Răng",
+            "Khung giờ đẹp nhất tại Chợ nổi Cái Răng",
+            "Ẩm thực đặc sản gần Chợ nổi Cái Răng"
+          ],
+          "raw_answer": "Chợ nổi Cái Răng tọa lạc trên sông Cần Thơ (quận Cái Răng, TP Cần Thơ), cách Bến Ninh Kiều khoảng 6km. Chợ họp từ 05:00 sáng và nhộn nhịp nhất từ 05:30 đến 07:00 sáng. Du khách nên xuất phát từ bến tàu lúc 05:00 - 05:30 sáng để đón bình minh rực rỡ và ngắm trọn vẹn cảnh hàng trăm ghe thuyền treo cây bẹo chào bán trái cây sông nước miền Tây.",
+          "matched_question": "Chợ nổi cái răng cần thơ sau sáp nhập nằm ở đâu và nên đi thuyền tham quan từ mấy giờ sáng vậy mn?",
+          "status": "success",
+          "context_used": false,
+          "retrieval_mode": "Hybrid (BM25 + FAISS Vector + TF-IDF)",
+          "llm_mode": "Grounded Template (Zero-Hallucination)",
+          "tokens": 126,
+          "input_tokens": 11,
+          "output_tokens": 115,
+          "time_taken": 0.2902848720550537,
+          "engine_time_ms": 239.28,
+          "pii_masked": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv_1796122396250",
+    "title": "Chợ nổi Cái Răng mấy giờ mở cửa?",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Chợ nổi Cái Răng mấy giờ mở cửa?",
+        "meta": null
+      },
+      {
+        "role": "assistant",
+        "content": "Chợ nổi Cái Răng tọa lạc trên sông Cần Thơ (quận Cái Răng, TP Cần Thơ), cách Bến Ninh Kiều khoảng 6km. Chợ họp từ 05:00 sáng và nhộn nhịp nhất từ 05:30 đến 07:00 sáng. Du khách nên xuất phát từ bến tàu lúc 05:00 - 05:30 sáng để đón bình minh rực rỡ và ngắm trọn vẹn cảnh hàng trăm ghe thuyền treo cây bẹo chào bán trái cây sông nước miền Tây.",
+        "meta": {
+          "answer": "Dạ, về câu hỏi của bạn tại **Chợ nổi Cái Răng** (Thành phố Cần Thơ):\n\nChợ nổi Cái Răng tọa lạc trên sông Cần Thơ (quận Cái Răng, TP Cần Thơ), cách Bến Ninh Kiều khoảng 6km. Chợ họp từ 05:00 sáng và nhộn nhịp nhất từ 05:30 đến 07:00 sáng. Du khách nên xuất phát từ bến tàu lúc 05:00 - 05:30 sáng để đón bình minh rực rỡ và ngắm trọn vẹn cảnh hàng trăm ghe thuyền treo cây bẹo chào bán trái cây sông nước miền Tây.\n\n🔗 **Cổng du lịch chính thức:** [https://canthotourism.vn/](https://canthotourism.vn/)\n\nNếu bạn cần mình mách thêm chỗ ăn ngon, khách sạn hoặc cách di chuyển đến đây thì cứ nhắn nhé!",
+          "destination": "Chợ nổi Cái Răng",
+          "province": "Thành phố Cần Thơ",
+          "source": "https://canthotourism.vn/",
+          "confidence": 0.88,
+          "related_questions": [
+            "Giá vé tham quan Chợ nổi Cái Răng",
+            "Khung giờ đẹp nhất tại Chợ nổi Cái Răng",
+            "Ẩm thực đặc sản gần Chợ nổi Cái Răng"
+          ],
+          "raw_answer": "Chợ nổi Cái Răng tọa lạc trên sông Cần Thơ (quận Cái Răng, TP Cần Thơ), cách Bến Ninh Kiều khoảng 6km. Chợ họp từ 05:00 sáng và nhộn nhịp nhất từ 05:30 đến 07:00 sáng. Du khách nên xuất phát từ bến tàu lúc 05:00 - 05:30 sáng để đón bình minh rực rỡ và ngắm trọn vẹn cảnh hàng trăm ghe thuyền treo cây bẹo chào bán trái cây sông nước miền Tây.",
+          "matched_question": "Chợ nổi cái răng cần thơ sau sáp nhập nằm ở đâu và nên đi thuyền tham quan từ mấy giờ sáng vậy mn?",
+          "status": "success",
+          "context_used": false,
+          "retrieval_mode": "Hybrid (BM25 + FAISS Vector + TF-IDF)",
+          "llm_mode": "Grounded Template (Zero-Hallucination)",
+          "tokens": 126,
+          "input_tokens": 11,
+          "output_tokens": 115,
+          "time_taken": 0.1366565227508545,
+          "engine_time_ms": 84.58,
+          "pii_masked": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv_1796123007578",
+    "title": "Làng hoa Sa Đéc ở đâu?",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Làng hoa Sa Đéc ở đâu?",
+        "meta": null
+      },
+      {
+        "role": "assistant",
+        "content": "Thời điểm ngắm hoa rực rỡ nhất tại Làng hoa Sa Đéc là vào tháng 12 Âm lịch (từ ngày 10 đến ngày 22 tháng Chạp, trước Tết Nguyên Đán 2 - 3 tuần). Lúc này toàn bộ cánh đồng hoa rộ sắc rực rỡ nhất để các thương lái vận chuyển hoa đi khắp các tỉnh thành phục vụ Tết cổ truyền.",
+        "meta": {
+          "answer": "Dạ, về câu hỏi của bạn tại **Làng hoa kiểng Sa Đéc** (Tỉnh Đồng Tháp):\n\n📍 **Địa chỉ hành chính hiện hành:** Đường Hoa Sa Đéc, phường Tân Quy Đông, TP. Sa Đéc, tỉnh Đồng Tháp\n\nThời điểm ngắm hoa rực rỡ nhất tại Làng hoa Sa Đéc là vào tháng 12 Âm lịch (từ ngày 10 đến ngày 22 tháng Chạp, trước Tết Nguyên Đán 2 - 3 tuần). Lúc này toàn bộ cánh đồng hoa rộ sắc rực rỡ nhất để các thương lái vận chuyển hoa đi khắp các tỉnh thành phục vụ Tết cổ truyền.\n\n🔗 **Cổng du lịch chính thức:** [https://dongthap.gov.vn/](https://dongthap.gov.vn/)\n\nNếu bạn cần mình mách thêm chỗ ăn ngon, khách sạn hoặc cách di chuyển đến đây thì cứ nhắn nhé!",
+          "destination": "Làng hoa kiểng Sa Đéc",
+          "province": "Tỉnh Đồng Tháp",
+          "source": "https://dongthap.gov.vn/",
+          "confidence": 0.86,
+          "related_questions": [
+            "Giá vé tham quan Làng hoa kiểng Sa Đéc",
+            "Khung giờ đẹp nhất tại Làng hoa kiểng Sa Đéc",
+            "Ẩm thực đặc sản gần Làng hoa kiểng Sa Đéc"
+          ],
+          "raw_answer": "Thời điểm ngắm hoa rực rỡ nhất tại Làng hoa Sa Đéc là vào tháng 12 Âm lịch (từ ngày 10 đến ngày 22 tháng Chạp, trước Tết Nguyên Đán 2 - 3 tuần). Lúc này toàn bộ cánh đồng hoa rộ sắc rực rỡ nhất để các thương lái vận chuyển hoa đi khắp các tỉnh thành phục vụ Tết cổ truyền.",
+          "matched_question": "Cho hoi lang hoa sa dec tinh dong thap moi nen di ngam hoa ruc ro nhat vao thoi gian nao a?",
+          "status": "success",
+          "context_used": false,
+          "retrieval_mode": "Hybrid (BM25 + FAISS Vector + TF-IDF)",
+          "llm_mode": "Grounded Template (Zero-Hallucination)",
+          "tokens": 93,
+          "input_tokens": 8,
+          "output_tokens": 85,
+          "time_taken": 0.11428451538085938,
+          "engine_time_ms": 63.01,
+          "pii_masked": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "conv_1796151976246",
+    "title": "Ad tư vấn giúp em Đến Sóc Trăng sau sáp nhập nên mua bánh pía ở lò bánh truyền thống nào ngon và chuẩn vị nhé?",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Ad tư vấn giúp em Đến Sóc Trăng sau sáp nhập nên mua bánh pía ở lò bánh truyền thống nào ngon và chuẩn vị nhé?",
+        "meta": null
+      },
+      {
+        "role": "assistant",
+        "content": "Đến Sóc Trăng, các lò bánh pía truyền thống nổi tiếng và chuẩn vị nhất để mua làm quà biếu gồm: Tân Huê Viên (thương hiệu lớn nhất, mẫu mã sang trọng, đa dạng vị kim sa, đậu xanh sầu riêng trứng muối), Công Lập Thành (lò bánh lâu đời chuẩn vị Triều Châu truyền thống), Lò bánh Quảng Trân (giữ nguyên bí quyết thủ công gia truyền từ xưa), và Tân Hưng. Du khách có thể mua tại showroom chính hãng trên tuyến Quốc lộ 1A (xã An Hiệp, Châu Thành) để thưởng thức bánh mới ra lò.",
+        "meta": {
+          "answer": "Dạ, về câu hỏi của bạn tại **Bánh pía Sóc Trăng & Bún nước lèo** (Thành phố Cần Thơ):\n\nĐến Sóc Trăng, các lò bánh pía truyền thống nổi tiếng và chuẩn vị nhất để mua làm quà biếu gồm: Tân Huê Viên (thương hiệu lớn nhất, mẫu mã sang trọng, đa dạng vị kim sa, đậu xanh sầu riêng trứng muối), Công Lập Thành (lò bánh lâu đời chuẩn vị Triều Châu truyền thống), Lò bánh Quảng Trân (giữ nguyên bí quyết thủ công gia truyền từ xưa), và Tân Hưng. Du khách có thể mua tại showroom chính hãng trên tuyến Quốc lộ 1A (xã An Hiệp, Châu Thành) để thưởng thức bánh mới ra lò.\n\n🔗 **Cổng du lịch chính thức:** [https://soctrangtourism.vn/](https://soctrangtourism.vn/)\n\nNếu bạn cần mình mách thêm chỗ ăn ngon, khách sạn hoặc cách di chuyển đến đây thì cứ nhắn nhé!",
+          "destination": "Bánh pía Sóc Trăng & Bún nước lèo",
+          "province": "Thành phố Cần Thơ",
+          "source": "https://soctrangtourism.vn/",
+          "confidence": 0.96,
+          "related_questions": [
+            "Giá vé tham quan Bánh pía Sóc Trăng & Bún nước lèo",
+            "Khung giờ đẹp nhất tại Bánh pía Sóc Trăng & Bún nước lèo",
+            "Ẩm thực đặc sản gần Bánh pía Sóc Trăng & Bún nước lèo"
+          ],
+          "raw_answer": "Đến Sóc Trăng, các lò bánh pía truyền thống nổi tiếng và chuẩn vị nhất để mua làm quà biếu gồm: Tân Huê Viên (thương hiệu lớn nhất, mẫu mã sang trọng, đa dạng vị kim sa, đậu xanh sầu riêng trứng muối), Công Lập Thành (lò bánh lâu đời chuẩn vị Triều Châu truyền thống), Lò bánh Quảng Trân (giữ nguyên bí quyết thủ công gia truyền từ xưa), và Tân Hưng. Du khách có thể mua tại showroom chính hãng trên tuyến Quốc lộ 1A (xã An Hiệp, Châu Thành) để thưởng thức bánh mới ra lò.",
+          "matched_question": "Ai có kinh nghiệm đi Bánh pía Sóc Trăng & Bún nước lèo cho mình hỏi Đến Sóc Trăng sau sáp nhập nên mua bánh pía ở lò bánh truyền thống nào ngon và chuẩn vị với?",
+          "status": "success",
+          "context_used": false,
+          "retrieval_mode": "Hybrid (BM25 + FAISS Vector + TF-IDF)",
+          "llm_mode": "Grounded Template (Zero-Hallucination)",
+          "telemetry": {
+            "pipeline_route": "hybrid_rag",
+            "preprocess_ms": 15.78,
+            "retrieval_ms": 206.31,
+            "postprocess_ms": 0.85,
+            "generation_ms": 0.01,
+            "total_engine_ms": 224.39,
+            "docs_returned": 6,
+            "top_score": 1.0667,
+            "retrieved_docs": [
+              {
+                "doc_stt": 26,
+                "destination": "Bánh pía Sóc Trăng & Bún nước lèo",
+                "province": "Thành phố Cần Thơ",
+                "question_snippet": "Ai có kinh nghiệm đi Bánh pía Sóc Trăng & Bún nước lèo cho mình hỏi Đến Sóc Trăng sau sáp nhập nên mua bánh pía ở lò bánh truyền thống nào ngon và chuẩn vị với?",
+                "bm25_rank": 1,
+                "faiss_sim": 0.9054,
+                "tfidf_sim": 0.5623,
+                "rrf_score": 0.17182,
+                "combined_score": 1.0667,
+                "doc_rank": 1
+              },
+              {
+                "doc_stt": null,
+                "destination": "Bánh pía Sóc Trăng & Bún nước lèo",
+                "province": "Thành phố Cần Thơ",
+                "question_snippet": "Thông tin tổng quan về Bánh pía Sóc Trăng & Bún nước lèo",
+                "bm25_rank": null,
+                "faiss_sim": 0.8904,
+                "tfidf_sim": 0.1673,
+                "rrf_score": 0.01855,
+                "combined_score": 0.8427,
+                "doc_rank": 2
+              },
+              {
+                "doc_stt": 6,
+                "destination": "Bánh pía Sóc Trăng & Bún nước lèo",
+                "province": "Thành phố Cần Thơ",
+                "question_snippet": "Ai có kinh nghiệm đi Bánh pía Sóc Trăng & Bún nước lèo cho mình hỏi Bún nước lèo miền Tây có gì đặc biệt và quán nào nổi tiếng chuẩn vị nhất với?",
+                "bm25_rank": null,
+                "faiss_sim": 0.8736,
+                "tfidf_sim": 0.087,
+                "rrf_score": 0.01797,
+                "combined_score": 0.791,
+                "doc_rank": 3
+              },
+              {
+                "doc_stt": 3,
+                "destination": "Bánh pía Sóc Trăng & Bún nước lèo",
+                "province": "Thành phố Cần Thơ",
+                "question_snippet": "Anh chị em cho hỏi Ăn bún nước lèo Sóc Trăng ăn kèm với những loại rau sống và gia vị gì?",
+                "bm25_rank": null,
+                "faiss_sim": 0.875,
+                "tfidf_sim": 0.0742,
+                "rrf_score": 0.01825,
+                "combined_score": 0.7845,
+                "doc_rank": 4
+              },
+              {
+                "doc_stt": 179,
+                "destination": "Chợ nổi Cái Răng",
+                "province": "Thành phố Cần Thơ",
+                "question_snippet": "Anh chị em cho hỏi Thuê tàu tham quan chợ nổi Cái Răng kết hợp lò hủ tiếu truyền thống giá thế nào?",
+                "bm25_rank": null,
+                "faiss_sim": 0.8463,
+                "tfidf_sim": 0.0594,
+                "rrf_score": 0.01742,
+                "combined_score": 0.4135,
+                "doc_rank": 5
+              }
+            ]
+          },
+          "tokens": 180,
+          "input_tokens": 33,
+          "output_tokens": 147,
+          "time_taken": 17.18926692008972,
+          "engine_time_ms": 289.54,
+          "pii_masked": false
+        }
+      },
+      {
+        "role": "user",
+        "content": "Mọi người cho em hỏi Khu vực bến Ninh Kiều có bãi đỗ xe ô tô du lịch và bãi gửi xe máy không với ạ?",
+        "meta": null
+      },
+      {
+        "role": "assistant",
+        "content": "Khu vực Bến Ninh Kiều có đầy đủ bãi giữ xe thuận tiện cho du khách: Đối với xe máy, du khách gửi tại các bãi xe công cộng có niêm yết giá dọc đường Hai Bà Trưng, công viên Ninh Kiều và bãi xe chợ cổ Cần Thơ (5.000đ - 10.000đ/lượt). Đối với xe ô tô du lịch và xe khách, bãi đỗ xe tập trung tại đường Phan Bội Châu, đường Ngô Quyền, bãi xe Trung tâm Thương mại Sense City (đại lộ Hòa Bình) hoặc bãi đỗ Nhà thiếu nhi quận Ninh Kiều chỉ cách bến vài phút đi bộ.",
+        "meta": {
+          "answer": "Dạ, về câu hỏi của bạn tại **Bến Ninh Kiều & Cầu đi bộ Tình Yêu** (Thành phố Cần Thơ):\n\nKhu vực Bến Ninh Kiều có đầy đủ bãi giữ xe thuận tiện cho du khách: Đối với xe máy, du khách gửi tại các bãi xe công cộng có niêm yết giá dọc đường Hai Bà Trưng, công viên Ninh Kiều và bãi xe chợ cổ Cần Thơ (5.000đ - 10.000đ/lượt). Đối với xe ô tô du lịch và xe khách, bãi đỗ xe tập trung tại đường Phan Bội Châu, đường Ngô Quyền, bãi xe Trung tâm Thương mại Sense City (đại lộ Hòa Bình) hoặc bãi đỗ Nhà thiếu nhi quận Ninh Kiều chỉ cách bến vài phút đi bộ.\n\n🔗 **Cổng du lịch chính thức:** [https://canthotourism.vn/](https://canthotourism.vn/)\n\nNếu bạn cần mình mách thêm chỗ ăn ngon, khách sạn hoặc cách di chuyển đến đây thì cứ nhắn nhé!",
+          "destination": "Bến Ninh Kiều & Cầu đi bộ Tình Yêu",
+          "province": "Thành phố Cần Thơ",
+          "source": "https://canthotourism.vn/",
+          "confidence": 0.97,
+          "related_questions": [
+            "Giá vé tham quan Bến Ninh Kiều & Cầu đi bộ Tình Yêu",
+            "Khung giờ đẹp nhất tại Bến Ninh Kiều & Cầu đi bộ Tình Yêu",
+            "Ẩm thực đặc sản gần Bến Ninh Kiều & Cầu đi bộ Tình Yêu"
+          ],
+          "raw_answer": "Khu vực Bến Ninh Kiều có đầy đủ bãi giữ xe thuận tiện cho du khách: Đối với xe máy, du khách gửi tại các bãi xe công cộng có niêm yết giá dọc đường Hai Bà Trưng, công viên Ninh Kiều và bãi xe chợ cổ Cần Thơ (5.000đ - 10.000đ/lượt). Đối với xe ô tô du lịch và xe khách, bãi đỗ xe tập trung tại đường Phan Bội Châu, đường Ngô Quyền, bãi xe Trung tâm Thương mại Sense City (đại lộ Hòa Bình) hoặc bãi đỗ Nhà thiếu nhi quận Ninh Kiều chỉ cách bến vài phút đi bộ.",
+          "matched_question": "Cho mình xin thông tin chính xác về Khu vực bến Ninh Kiều có bãi đỗ xe ô tô du lịch và bãi gửi xe máy không?",
+          "status": "success",
+          "context_used": false,
+          "retrieval_mode": "Hybrid (BM25 + FAISS Vector + TF-IDF)",
+          "llm_mode": "Grounded Template (Zero-Hallucination)",
+          "telemetry": {
+            "pipeline_route": "hybrid_rag",
+            "preprocess_ms": 5.41,
+            "retrieval_ms": 286.9,
+            "postprocess_ms": 0.45,
+            "generation_ms": 0.01,
+            "total_engine_ms": 293.77,
+            "docs_returned": 7,
+            "top_score": 1.0902,
+            "retrieved_docs": [
+              {
+                "doc_stt": 55,
+                "destination": "Bến Ninh Kiều & Cầu đi bộ Tình Yêu",
+                "province": "Thành phố Cần Thơ",
+                "question_snippet": "Cho mình xin thông tin chính xác về Khu vực bến Ninh Kiều có bãi đỗ xe ô tô du lịch và bãi gửi xe máy không?",
+                "bm25_rank": 1,
+                "faiss_sim": 0.9097,
+                "tfidf_sim": 0.6015,
+                "rrf_score": 0.14304,
+                "combined_score": 1.0902,
+                "doc_rank": 1
+              },
+              {
+                "doc_stt": 58,
+                "destination": "Bến Ninh Kiều & Cầu đi bộ Tình Yêu",
+                "province": "Thành phố Cần Thơ",
+                "question_snippet": "cho e hoi buổi tối dạo bến ninh kiều và cầu đi bộ cần thơ có mất phí tham quan không",
+                "bm25_rank": 9,
+                "faiss_sim": 0.8499,
+                "tfidf_sim": 0.1948,
+                "rrf_score": 0.03304,
+                "combined_score": 0.8396,
+                "doc_rank": 2
+              },
+              {
+                "doc_stt": 33,
+                "destination": "Bến Ninh Kiều & Cầu đi bộ Tình Yêu",
+                "province": "Thành phố Cần Thơ",
+                "question_snippet": "Dạ em là sinh viên đang làm bài tập du lịch ĐBSCL, cho em hỏi du thuyen ben ninh kieu can tho may gio chay ban dem ạ?",
+                "bm25_rank": null,
+                "faiss_sim": 0.8456,
+                "tfidf_sim": 0.1207,
+                "rrf_score": 0.01797,
+                "combined_score": 0.7969,
+                "doc_rank": 3
+              },
+              {
+                "doc_stt": 1072,
+                "destination": "Quần đảo Nam Du & Quần đảo Bà Lụa",
+                "province": "Tỉnh An Giang",
+                "question_snippet": "Bãi tắm cây mến ở nam du có dịch vụ cho thuê lều cắm trại và xe máy không vậy mn?",
+                "bm25_rank": null,
+                "faiss_sim": 0.8491,
+                "tfidf_sim": 0.0995,
+                "rrf_score": 0.01825,
+                "combined_score": 0.4368,
+                "doc_rank": 4
+              },
+              {
+                "doc_stt": null,
+                "destination": "Tổng quan Thành phố Cần Thơ",
+                "province": "Thành phố Cần Thơ (mới, gồm Cần Thơ, Hậu Giang, Sóc Trăng)",
+                "question_snippet": "Tổng quan du lịch Thành phố Cần Thơ",
+                "bm25_rank": null,
+                "faiss_sim": 0.84,
+                "tfidf_sim": 0.0811,
+                "rrf_score": 0.01742,
+                "combined_score": 0.4226,
+                "doc_rank": 5
+              }
+            ]
+          },
+          "tokens": 184,
+          "input_tokens": 33,
+          "output_tokens": 151,
+          "time_taken": 0.3552849292755127,
+          "engine_time_ms": 302.28,
+          "pii_masked": false
+        }
+      },
+      {
+        "role": "user",
+        "content": "Chợ nổi Ngã Bảy Phụng Hiệp sau sáp nhập nằm ở đâu và có gì đặc sắc?",
+        "meta": null
+      },
+      {
+        "role": "assistant",
+        "content": "Chợ nổi Ngã Bảy (Phụng Hiệp) tọa lạc tại thành phố Ngã Bảy (vùng liên kết đô thị Cần Thơ - Hậu Giang mở rộng), cách trung tâm Cần Thơ khoảng 30km. Điểm đặc sắc độc nhất vô nhị là chợ nằm ngay nơi giao nhau tự nhiên của 7 con sông: Cái Côn, Mang Cá, Búng Tàu, Sóc Trăng, Xẻo Môn, Lái Hiếu và Xẻo Vông, từng đi vào bài vọng cổ 'Tình anh bán chiếu' nổi tiếng.",
+        "meta": {
+          "answer": "Dạ, về câu hỏi của bạn tại **Chợ nổi Ngã Bảy (Phụng Hiệp)** (Thành phố Cần Thơ):\n\n📍 **Địa chỉ hành chính hiện hành:** Phường Ngã Bảy, TP. Ngã Bảy, tỉnh Hậu Giang (cụm Cần Thơ)\n\nChợ nổi Ngã Bảy (Phụng Hiệp) tọa lạc tại thành phố Ngã Bảy (vùng liên kết đô thị Cần Thơ - Hậu Giang mở rộng), cách trung tâm Cần Thơ khoảng 30km. Điểm đặc sắc độc nhất vô nhị là chợ nằm ngay nơi giao nhau tự nhiên của 7 con sông: Cái Côn, Mang Cá, Búng Tàu, Sóc Trăng, Xẻo Môn, Lái Hiếu và Xẻo Vông, từng đi vào bài vọng cổ 'Tình anh bán chiếu' nổi tiếng.\n\n🔗 **Cổng du lịch chính thức:** [https://dulichhaugiang.com.vn/](https://dulichhaugiang.com.vn/)\n\nNếu bạn cần mình mách thêm chỗ ăn ngon, khách sạn hoặc cách di chuyển đến đây thì cứ nhắn nhé!",
+          "destination": "Chợ nổi Ngã Bảy (Phụng Hiệp)",
+          "province": "Thành phố Cần Thơ",
+          "source": "https://dulichhaugiang.com.vn/",
+          "confidence": 0.91,
+          "related_questions": [
+            "Giá vé tham quan Chợ nổi Ngã Bảy (Phụng Hiệp)",
+            "Khung giờ đẹp nhất tại Chợ nổi Ngã Bảy (Phụng Hiệp)",
+            "Ẩm thực đặc sản gần Chợ nổi Ngã Bảy (Phụng Hiệp)"
+          ],
+          "raw_answer": "Chợ nổi Ngã Bảy (Phụng Hiệp) tọa lạc tại thành phố Ngã Bảy (vùng liên kết đô thị Cần Thơ - Hậu Giang mở rộng), cách trung tâm Cần Thơ khoảng 30km. Điểm đặc sắc độc nhất vô nhị là chợ nằm ngay nơi giao nhau tự nhiên của 7 con sông: Cái Côn, Mang Cá, Búng Tàu, Sóc Trăng, Xẻo Môn, Lái Hiếu và Xẻo Vông, từng đi vào bài vọng cổ 'Tình anh bán chiếu' nổi tiếng.",
+          "matched_question": "Cho mình xin thông tin chính xác về Chợ nổi Ngã Bảy Phụng Hiệp sau sáp nhập nằm ở đâu và có gì đặc sắc?",
+          "status": "success",
+          "context_used": false,
+          "retrieval_mode": "Hybrid (BM25 + FAISS Vector + TF-IDF)",
+          "llm_mode": "Grounded Template (Zero-Hallucination)",
+          "telemetry": {
+            "pipeline_route": "hybrid_rag",
+            "preprocess_ms": 5.97,
+            "retrieval_ms": 251.01,
+            "postprocess_ms": 0.25,
+            "generation_ms": 0.01,
+            "total_engine_ms": 258.35,
+            "docs_returned": 7,
+            "top_score": 1.0875,
+            "retrieved_docs": [
+              {
+                "doc_stt": 235,
+                "destination": "Chợ nổi Ngã Bảy (Phụng Hiệp)",
+                "province": "Thành phố Cần Thơ",
+                "question_snippet": "Cho mình xin thông tin chính xác về Chợ nổi Ngã Bảy Phụng Hiệp sau sáp nhập nằm ở đâu và có gì đặc sắc?",
+                "bm25_rank": 1,
+                "faiss_sim": 0.9038,
+                "tfidf_sim": 0.6015,
+                "rrf_score": 0.14304,
+                "combined_score": 1.0875,
+                "doc_rank": 1
+              },
+              {
+                "doc_stt": 239,
+                "destination": "Chợ nổi Ngã Bảy (Phụng Hiệp)",
+                "province": "Thành phố Cần Thơ",
+                "question_snippet": "Ai có kinh nghiệm đi Chợ nổi Ngã Bảy (Phụng Hiệp) cho mình hỏi Chợ nổi Ngã Bảy Phụng Hiệp sau sáp nhập nằm ở đâu và có gì đặc sắc với?",
+                "bm25_rank": 9,
+                "faiss_sim": 0.8701,
+                "tfidf_sim": 0.5934,
+                "rrf_score": 0.03304,
+                "combined_score": 1.0679,
+                "doc_rank": 2
+              },
+              {
+                "doc_stt": 208,
+                "destination": "Chợ nổi Ngã Bảy (Phụng Hiệp)",
+                "province": "Thành phố Cần Thơ",
+                "question_snippet": "Cho mình hỏi Đặc sản trái cây nổi tiếng tại vùng Ngã Bảy Phụng Hiệp là gì?",
+                "bm25_rank": null,
+                "faiss_sim": 0.8562,
+                "tfidf_sim": 0.2295,
+                "rrf_score": 0.01825,
+                "combined_score": 0.8615,
+                "doc_rank": 3
+              },
+              {
+                "doc_stt": 211,
+                "destination": "Chợ nổi Ngã Bảy (Phụng Hiệp)",
+                "province": "Thành phố Cần Thơ",
+                "question_snippet": "Cho mình xin thông tin chính xác về cho noi nga bay phung hiep gio hop cho nhu the nao?",
+                "bm25_rank": null,
+                "faiss_sim": 0.8403,
+                "tfidf_sim": 0.226,
+                "rrf_score": 0.01742,
+                "combined_score": 0.8525,
+                "doc_rank": 4
+              },
+              {
+                "doc_stt": null,
+                "destination": "Chợ nổi Ngã Bảy (Phụng Hiệp)",
+                "province": "Thành phố Cần Thơ",
+                "question_snippet": "Thông tin tổng quan về Chợ nổi Ngã Bảy (Phụng Hiệp)",
+                "bm25_rank": null,
+                "faiss_sim": 0.8535,
+                "tfidf_sim": 0.1874,
+                "rrf_score": 0.01797,
+                "combined_score": 0.8372,
+                "doc_rank": 5
+              }
+            ]
+          },
+          "tokens": 140,
+          "input_tokens": 22,
+          "output_tokens": 118,
+          "time_taken": 0.3270113468170166,
+          "engine_time_ms": 273.86,
+          "pii_masked": false
+        }
+      },
+      {
+        "role": "user",
+        "content": "Ad cho e hoi tre em duoi 1 met vao my quynh safari co duoc mien phi ve khong vs?",
+        "meta": null
+      },
+      {
+        "role": "assistant",
+        "content": "Trẻ em cao dưới 1.0 mét vào Mỹ Quỳnh Safari được HOÀN TOÀN MIỄN PHÍ VÉ 100%. Đây là điểm đến cực kỳ lý tưởng và tiết kiệm cho các gia đình có con nhỏ vui chơi dịp cuối tuần. (Lưu ý: Mức giá vé/chi phí dịch vụ mang tính tham khảo, có thể thay đổi vào mùa cao điểm hoặc dịp Lễ, Tết theo quy định của ban quản lý).",
+        "meta": {
+          "answer": "Dạ, về câu hỏi của bạn tại **Vườn thú Mỹ Quỳnh Safari (Đức Hòa)** (Tỉnh Đồng Tháp):\n\nTrẻ em cao dưới 1.0 mét vào Mỹ Quỳnh Safari được HOÀN TOÀN MIỄN PHÍ VÉ 100%. Đây là điểm đến cực kỳ lý tưởng và tiết kiệm cho các gia đình có con nhỏ vui chơi dịp cuối tuần. (Lưu ý: Mức giá vé/chi phí dịch vụ mang tính tham khảo, có thể thay đổi vào mùa cao điểm hoặc dịp Lễ, Tết theo quy định của ban quản lý).\n\n🔗 **Cổng du lịch chính thức:** [https://dulichlongan.gov.vn/](https://dulichlongan.gov.vn/)\n\nNếu bạn cần mình mách thêm chỗ ăn ngon, khách sạn hoặc cách di chuyển đến đây thì cứ nhắn nhé!",
+          "destination": "Vườn thú Mỹ Quỳnh Safari (Đức Hòa)",
+          "province": "Tỉnh Đồng Tháp",
+          "source": "https://dulichlongan.gov.vn/",
+          "confidence": 0.95,
+          "related_questions": [
+            "Giá vé tham quan Vườn thú Mỹ Quỳnh Safari (Đức Hòa)",
+            "Khung giờ đẹp nhất tại Vườn thú Mỹ Quỳnh Safari (Đức Hòa)",
+            "Ẩm thực đặc sản gần Vườn thú Mỹ Quỳnh Safari (Đức Hòa)"
+          ],
+          "raw_answer": "Trẻ em cao dưới 1.0 mét vào Mỹ Quỳnh Safari được HOÀN TOÀN MIỄN PHÍ VÉ 100%. Đây là điểm đến cực kỳ lý tưởng và tiết kiệm cho các gia đình có con nhỏ vui chơi dịp cuối tuần. (Lưu ý: Mức giá vé/chi phí dịch vụ mang tính tham khảo, có thể thay đổi vào mùa cao điểm hoặc dịp Lễ, Tết theo quy định của ban quản lý).",
+          "matched_question": "Cho mình xin thông tin chính xác về Trẻ em dưới 1 mét vào Mỹ Quỳnh Safari có được miễn phí vé không?",
+          "status": "success",
+          "context_used": false,
+          "retrieval_mode": "Hybrid (BM25 + FAISS Vector + TF-IDF)",
+          "llm_mode": "Grounded Template (Zero-Hallucination)",
+          "telemetry": {
+            "pipeline_route": "hybrid_rag",
+            "preprocess_ms": 3.66,
+            "retrieval_ms": 245.36,
+            "postprocess_ms": 0.55,
+            "generation_ms": 0.01,
+            "total_engine_ms": 250.09,
+            "docs_returned": 6,
+            "top_score": 0.9719,
+            "retrieved_docs": [
+              {
+                "doc_stt": 1529,
+                "destination": "Vườn thú Mỹ Quỳnh Safari (Đức Hòa)",
+                "province": "Tỉnh Đồng Tháp",
+                "question_snippet": "Cho mình xin thông tin chính xác về Trẻ em dưới 1 mét vào Mỹ Quỳnh Safari có được miễn phí vé không?",
+                "bm25_rank": 1,
+                "faiss_sim": 0.8953,
+                "tfidf_sim": 0.3981,
+                "rrf_score": 0.15753,
+                "combined_score": 0.9719,
+                "doc_rank": 1
+              },
+              {
+                "doc_stt": 1539,
+                "destination": "Vườn thú Mỹ Quỳnh Safari (Đức Hòa)",
+                "province": "Tỉnh Đồng Tháp",
+                "question_snippet": "Gia ve vao cong va ve tron goi tai vuon thu my quynh safari duc hoa la bao nhieu?",
+                "bm25_rank": 10,
+                "faiss_sim": 0.8436,
+                "tfidf_sim": 0.1752,
+                "rrf_score": 0.03171,
+                "combined_score": 0.8259,
+                "doc_rank": 2
+              },
+              {
+                "doc_stt": 1521,
+                "destination": "Vườn thú Mỹ Quỳnh Safari (Đức Hòa)",
+                "province": "Tỉnh Đồng Tháp",
+                "question_snippet": "Cho e hoi my quynh safari duc hoa co nhung loai thu ban hoang da nao?",
+                "bm25_rank": null,
+                "faiss_sim": 0.8619,
+                "tfidf_sim": 0.0842,
+                "rrf_score": 0.01855,
+                "combined_score": 0.7842,
+                "doc_rank": 3
+              },
+              {
+                "doc_stt": null,
+                "destination": "Tổng quan Tỉnh Vĩnh Long",
+                "province": "Tỉnh Vĩnh Long (mới, gồm Vĩnh Long, Bến Tre, Trà Vinh)",
+                "question_snippet": "Tổng quan du lịch Tỉnh Vĩnh Long",
+                "bm25_rank": null,
+                "faiss_sim": 0.8473,
+                "tfidf_sim": 0.0216,
+                "rrf_score": 0.01825,
+                "combined_score": 0.3931,
+                "doc_rank": 4
+              },
+              {
+                "doc_stt": null,
+                "destination": "Tổng quan Tỉnh Đồng Tháp",
+                "province": "Tỉnh Đồng Tháp (mới, gồm Đồng Tháp & Tiền Giang; liên kết tiểu vùng Đồng Tháp Mười)",
+                "question_snippet": "Tổng quan du lịch Tỉnh Đồng Tháp",
+                "bm25_rank": null,
+                "faiss_sim": 0.8458,
+                "tfidf_sim": 0.016,
+                "rrf_score": 0.01769,
+                "combined_score": 0.3894,
+                "doc_rank": 5
+              }
+            ]
+          },
+          "tokens": 131,
+          "input_tokens": 26,
+          "output_tokens": 105,
+          "time_taken": 0.3111989498138428,
+          "engine_time_ms": 256.93,
+          "pii_masked": false
+        }
+      },
+      {
+        "role": "user",
+        "content": "test timeout",
+        "meta": null
+      },
+      {
+        "role": "assistant",
+        "content": "⏰ HẾT THỜI GIAN CHỜ PHẢN HỒI (TIMEOUT 10.0s)!\n\nHệ thống đã xử lý vượt quá thời gian tối đa **10.0 giây**. Cơ chế hủy có kiểm soát đã tự động ngắt kết nối an toàn để giải phóng tài nguyên máy chủ.\n\n👉 Gợi ý khắc phục:\n• Bạn vui lòng gửi lại câu hỏi ngắn gọn hơn.\n• Hỏi trực tiếp địa danh cần tìm hiểu (VD: Chợ nổi Cái Răng, Rừng tràm Trà Sư...).",
+        "meta": {
+          "answer": "⏰ HẾT THỜI GIAN CHỜ PHẢN HỒI (TIMEOUT 10.0s)!\n\nHệ thống đã xử lý vượt quá thời gian tối đa **10.0 giây**. Cơ chế hủy có kiểm soát đã tự động ngắt kết nối an toàn để giải phóng tài nguyên máy chủ.\n\n👉 Gợi ý khắc phục:\n• Bạn vui lòng gửi lại câu hỏi ngắn gọn hơn.\n• Hỏi trực tiếp địa danh cần tìm hiểu (VD: Chợ nổi Cái Răng, Rừng tràm Trà Sư...).",
+          "destination": "Timeout (10.0s)",
+          "province": "ĐBSCL",
+          "source": "https://vietnamtourism.gov.vn/",
+          "confidence": 0.0,
+          "status": "timeout_error",
+          "tokens": 127,
+          "input_tokens": 2,
+          "output_tokens": 125,
+          "time_taken": 10.064887046813965,
+          "engine_time_ms": 10007.8,
+          "pii_masked": false
+        }
+      },
+      {
+        "role": "user",
+        "content": "tây ninh có những địa điểm nào",
+        "meta": null
+      },
+      {
+        "role": "assistant",
+        "content": "Dạ chào bạn nhen! Tỉnh **Tây Ninh (mới)** (hợp nhất từ Tây Ninh và Long An theo Nghị quyết 202/2025/QH15) thuộc vùng **Đông Nam Bộ** (miền Đông), không thuộc phạm vi vùng Đồng bằng sông Cửu Long (ĐBSCL).\n\nVùng ĐBSCL sau khi sắp xếp địa giới hành chính hiện nay gồm **5 đơn vị hành chính cấp tỉnh/thành phố**:\n1. **Thành phố Cần Thơ** (gồm Cần Thơ, Hậu Giang, Sóc Trăng)\n2. **Tỉnh An Giang** (gồm An Giang & Kiên Giang)\n3. **Tỉnh Cà Mau** (gồm Cà Mau & Bạc Liêu)\n4. **Tỉnh Đồng Tháp** (gồm Đồng Tháp & Tiền Giang)\n5. **Tỉnh Vĩnh Long** (gồm Vĩnh Long, Bến Tre, Trà Vinh)\n\nNếu bạn quan tâm đến du lịch miền Tây sông nước ĐBSCL, bạn hãy chọn một trong 5 tỉnh/thành trên để mình tư vấn chi tiết nhen!",
+        "meta": {
+          "answer": "Dạ chào bạn nhen! Tỉnh **Tây Ninh (mới)** (hợp nhất từ Tây Ninh và Long An theo Nghị quyết 202/2025/QH15) thuộc vùng **Đông Nam Bộ** (miền Đông), không thuộc phạm vi vùng Đồng bằng sông Cửu Long (ĐBSCL).\n\nVùng ĐBSCL sau khi sắp xếp địa giới hành chính hiện nay gồm **5 đơn vị hành chính cấp tỉnh/thành phố**:\n1. **Thành phố Cần Thơ** (gồm Cần Thơ, Hậu Giang, Sóc Trăng)\n2. **Tỉnh An Giang** (gồm An Giang & Kiên Giang)\n3. **Tỉnh Cà Mau** (gồm Cà Mau & Bạc Liêu)\n4. **Tỉnh Đồng Tháp** (gồm Đồng Tháp & Tiền Giang)\n5. **Tỉnh Vĩnh Long** (gồm Vĩnh Long, Bến Tre, Trà Vinh)\n\nNếu bạn quan tâm đến du lịch miền Tây sông nước ĐBSCL, bạn hãy chọn một trong 5 tỉnh/thành trên để mình tư vấn chi tiết nhen!",
+          "destination": "Chỉ dẫn địa lý: Tây Ninh thuộc Đông Nam Bộ",
+          "province": "Đông Nam Bộ (Ngoài phạm vi ĐBSCL)",
+          "source": "https://canthotourism.vn/",
+          "confidence": 1.0,
+          "related_questions": [
+            "Tổng quan du lịch ĐBSCL",
+            "Cần Thơ",
+            "An Giang",
+            "Đồng Tháp",
+            "Cà Mau",
+            "Vĩnh Long"
+          ],
+          "status": "success",
+          "raw_answer": "Dạ chào bạn nhen! Tỉnh **Tây Ninh (mới)** (hợp nhất từ Tây Ninh và Long An theo Nghị quyết 202/2025/QH15) thuộc vùng **Đông Nam Bộ** (miền Đông), không thuộc phạm vi vùng Đồng bằng sông Cửu Long (ĐBSCL).\n\nVùng ĐBSCL sau khi sắp xếp địa giới hành chính hiện nay gồm **5 đơn vị hành chính cấp tỉnh/thành phố**:\n1. **Thành phố Cần Thơ** (gồm Cần Thơ, Hậu Giang, Sóc Trăng)\n2. **Tỉnh An Giang** (gồm An Giang & Kiên Giang)\n3. **Tỉnh Cà Mau** (gồm Cà Mau & Bạc Liêu)\n4. **Tỉnh Đồng Tháp** (gồm Đồng Tháp & Tiền Giang)\n5. **Tỉnh Vĩnh Long** (gồm Vĩnh Long, Bến Tre, Trà Vinh)\n\nNếu bạn quan tâm đến du lịch miền Tây sông nước ĐBSCL, bạn hãy chọn một trong 5 tỉnh/thành trên để mình tư vấn chi tiết nhen!",
+          "retrieval_mode": "Hybrid (BM25 + FAISS Vector + TF-IDF)",
+          "llm_mode": "Grounded Template (Zero-Hallucination)",
+          "telemetry": {
+            "pipeline_route": "domain_boundary",
+            "preprocess_ms": 103.99,
+            "retrieval_ms": 0.0,
+            "postprocess_ms": 0.0,
+            "generation_ms": 0.33,
+            "total_engine_ms": 105.64,
+            "docs_returned": 0,
+            "top_score": null,
+            "retrieved_docs": []
+          },
+          "tokens": 273,
+          "input_tokens": 8,
+          "output_tokens": 265,
+          "time_taken": 0.17750310897827148,
+          "engine_time_ms": 121.68,
+          "pii_masked": false
+        }
+      }
+    ]
+  }
+]

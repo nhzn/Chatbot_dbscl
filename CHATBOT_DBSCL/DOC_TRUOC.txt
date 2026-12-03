@@ -1,0 +1,22 @@
+BẢN SỬA BỘ CÀI — KHÔNG CẦN PYTHON ĐỂ CÀI GIAO DIỆN
+
+Lỗi bản trước: trình chạy py trên máy trỏ đến C:\Python314\python.exe không tồn tại.
+Bản này dùng COPY/XCOPY/FC có sẵn trên Windows, không gọi py hoặc python khi cài.
+
+1. Tắt chatbot bằng Ctrl+C trong cửa sổ chạy chatbot.
+2. Giải nén TOÀN BỘ ZIP mới vào một thư mục mới.
+3. Nhấp đúp CAI_LOGIN_DONG.bat. Chờ dòng DA CAI LOGIN DONG THANH CONG.
+4. Chạy lại chatbot bằng cách trước đây bạn vẫn chạy được; nhấn Ctrl+F5.
+
+Thư mục đích mặc định: D:\CHATBOT ĐBSCL.
+Gói chỉ thay login_view.py, login_view_legacy.py và thư mục mekong_login.
+Giao diện cũ được sao lưu trong SAO_LUU_LOGIN_... bên trong dự án.
+Muốn khôi phục: tắt chatbot, chạy KHOI_PHUC_LOGIN_CU.bat trong thư mục sao lưu.
+Database, cấu hình và mã chatbot không bị thay đổi.
+
+Để cài vào thư mục khác: kéo thư mục dự án thả lên CAI_LOGIN_DONG.bat,
+hoặc dùng CMD: CAI_LOGIN_DONG.bat "đường dẫn thư mục chứa app.py".
+
+Bản này chỉ bỏ phụ thuộc Python khi CHÉP giao diện. Chạy chatbot vẫn cần môi trường
+Python mà bạn đang dùng để chạy app thành công. Không cần sửa hoặc cài lại Python chỉ để cài giao diện.
+Đã kiểm tra cấu trúc gói, mục tiêu chép và kiểm tra byte; chưa chạy bộ cài BAT trên Windows.

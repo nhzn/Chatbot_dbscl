@@ -1,0 +1,30 @@
+==============================================================================
+BÁO CÁO ĐÁNH GIÁ CHẤT LƯỢNG CHATBOT DU LỊCH ĐỒNG BẰNG SÔNG CỬU LONG
+KIẾN TRÚC: HYBRID (BM25 + FAISS VECTOR + TF-IDF) | LANGCHAIN LCEL (100% OFFLINE)
+==============================================================================
+1. TỔNG QUAN KIẾN TRÚC & KẾT QUẢ:
+   - Bộ truy xuất (Retrieval Engine):         Hybrid (BM25 + FAISS Vector + TF-IDF)
+   - Vai trò LangChain:                       LCEL Pipeline Orchestrator + FAISS + BM25 + Memory
+   - Tổng số câu hỏi kiểm thử (Test Set):     400 câu
+   - Đúng Điểm đến Top-1 (Destination Acc):   399/400 (99.75 %)
+   - Đúng Nội dung Trả lời (Exact Answer):    364/400 (91.00 %)
+   - Tỷ lệ truy xuất đúng Top-3 (Top-3):      99.75 %
+   - Nhớ ngữ cảnh đa lượt (Multi-turn):       7/7 (100.0 %)
+   - Điểm tin cậy trung bình (Mean Conf):     95.0 % (Dao động: 55% - 98%)
+   - Tốc độ truy xuất trung bình (Latency):   38.93 ms / câu
+   - Chi phí API sử dụng:                     0 VNĐ (Hoàn toàn miễn phí, chạy Local)
+
+2. KẾT QUẢ THEO 5 CỤM ĐƠN VỊ HÀNH CHÍNH MỚI VÙNG ĐBSCL:
+   Đơn Vị Hành Chính Mới          | Số câu | Đúng Điểm đến  | Đúng Câu trả lời
+   -------------------------------|--------|----------------|-----------------
+   Thành phố Cần Thơ              | 88     |  88/88  (100.0%) |  81/88  ( 92.0%)
+   Tỉnh An Giang                  | 78     |  77/78  ( 98.7%) |  69/78  ( 88.5%)
+   Tỉnh Cà Mau                    | 54     |  54/54  (100.0%) |  50/54  ( 92.6%)
+   Tỉnh Vĩnh Long                 | 84     |  84/84  (100.0%) |  80/84  ( 95.2%)
+   Tỉnh Đồng Tháp                 | 96     |  96/96  (100.0%) |  84/96  ( 87.5%)
+
+3. ĐÁNH GIÁ KẾT LUẬN:
+   - Đã khắc phục cách chấm cũ: đo cả độ chính xác Điểm đến (Destination) lẫn Nội dung câu trả lời (Exact Answer).
+   - Đã tích hợp FAISS Vector Store (Semantic Embeddings tiếng Việt offline) kết hợp BM25 & TF-IDF bằng Reciprocal Rank Fusion.
+   - Đã hỗ trợ Multi-turn Memory (nhớ điểm đến/tỉnh ở lượt trước cho các câu hỏi nối tiếp) và tùy chọn Ollama LLM cục bộ.
+==============================================================================

@@ -1,0 +1,18 @@
+# Biến môi trường & cấu hình bảo mật
+.env
+.env.local
+*.env
+
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.bak
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# CSDL cục bộ nhạy cảm (tùy chọn)
+*.db-journal

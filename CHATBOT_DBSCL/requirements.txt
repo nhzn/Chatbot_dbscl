@@ -1,0 +1,18 @@
+# Các thư viện phục vụ Chatbot Du Lịch ĐBSCL (LangChain Local - 100% Offline, Không API ngoài)
+langchain>=1.4.0
+langchain-community>=0.4.0
+langchain-core>=1.6.0
+langchain-huggingface>=0.1.0
+langchain-ollama>=0.2.0
+faiss-cpu>=1.8.0
+sentence-transformers>=3.0.0
+streamlit>=1.40.0
+scikit-learn>=1.6.0
+rank-bm25>=0.2.2
+numpy>=1.26.0
+pandas>=2.0.0
+bcrypt>=4.0.0
+python-dotenv>=1.0.0
+openpyxl>=3.1.0
+pymysql>=1.1.0
+mysql-connector-python>=9.0.0
